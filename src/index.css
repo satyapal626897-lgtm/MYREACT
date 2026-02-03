@@ -1,0 +1,25 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+display: flex;
+justify-content: space-between;
+padding: 15px 30px;
+background: #111;
+}
+
+
+.navbar a {
+color: white;
+margin-left: 15px;
+text-decoration: none;
+}
+
+
+.page {
+padding: 60px;
+text-align: center;
+}

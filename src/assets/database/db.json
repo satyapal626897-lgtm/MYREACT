@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Satya Kumar",
+        "email": "satya@example.com",
+        "phone": "9876543210",
+        "roomType": "Double",
+        "nights": 3,
+        "extras": {
+            "breakfast": true,
+            "pickup": false
+        },
+        "totalPrice": 6200
+    },
+    {
+        "name": "Anita Sharma",
+        "email": "anita@example.com",
+        "phone": "9123456780",
+        "roomType": "Suite",
+        "nights": 2,
+        "extras": {
+            "breakfast": false,
+            "pickup": true
+        },
+        "totalPrice": 11000
+    }
+]

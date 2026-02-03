@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Page ===== */
+.login-container {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1501117716987-c8e1ecb210c7")
+      center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ===== Heading ===== */
+.login-container h2 {
+  color: #fff;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ===== Card ===== */
+.login-container form {
+  background: rgba(255, 255, 255, 0.95);
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  animation: fadeUp 0.8s ease;
+}
+
+/* ===== Inputs ===== */
+.login-container input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #c59d5f;
+  box-shadow: 0 0 0 2px rgba(197, 157, 95, 0.3);
+}
+
+/* ===== Button ===== */
+.login-container button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #c59d5f, #a77b43);
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(197, 157, 95, 0.5);
+}
+
+/* ===== Error ===== */
+.error {
+  background: #ffe5e5;
+  color: #c10000;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ===== Signup Text ===== */
+.login-container p {
+  margin-top: 15px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.login-container span {
+  color: #f5c16c;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-container span:hover {
+  text-decoration: underline;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
